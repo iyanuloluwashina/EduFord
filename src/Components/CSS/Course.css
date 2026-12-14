@@ -1,0 +1,236 @@
+.cardholder {
+  width: 100%;
+  height: 100vh;
+  background: #ffffff;
+  display: flex;
+  justify-content: center;
+
+  .cardholder_wrapper {
+    width: 90%;
+    height: 80vh;
+    padding-top: 50px;
+
+    .cardholder_text {
+      width: 100%;
+      height: 25vh;
+      text-align: center;
+
+      h1 {
+        font-size: 40px;
+        font-weight: 600;
+        color: #222;
+        /* margin-bottom: 15px; */
+        text-transform: capitalize;
+      }
+
+      p {
+        font-size: 15px;
+        color: #777;
+      }
+    }
+
+    .cardbox_holder {
+      width: 100%;
+      height: 50vh;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 30px;
+
+      .cardbox_wrapper {
+        width: 30%;
+        height: 40vh;
+        background: #fef2f2;
+        border-radius: 10px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 25px;
+        text-align: center;
+        transition: 0.5s;
+
+        &:hover {
+          box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+        }
+
+        h3 {
+          font-size: 25px;
+          font-weight: 600;
+          margin-bottom: 20px;
+        }
+
+        p {
+          font-size: 15px;
+          color: #777;
+        }
+      }
+    }
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .cardholder {
+    height: auto;
+    min-height: 100vh;
+
+    .cardholder_wrapper {
+      width: 92%;
+      height: auto;
+      padding-top: 45px;
+
+      .cardholder_text {
+        height: 22vh;
+
+        h1 {
+          font-size: 35px;
+        }
+
+        p {
+          font-size: 14px;
+        }
+      }
+
+      .cardbox_holder {
+        height: auto;
+        gap: 20px;
+
+        .cardbox_wrapper {
+          width: 33%;
+          height: 42vh;
+          padding: 18px;
+
+          h3 {
+            font-size: 21px;
+          }
+
+          p {
+            font-size: 13px;
+
+            br {
+              display: none;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 425px) {
+  .cardholder {
+    height: auto;
+    padding-bottom: 40px;
+
+    .cardholder_wrapper {
+      width: 90%;
+      height: auto;
+      padding-top: 40px;
+
+      .cardholder_text {
+        height: auto;
+        margin-bottom: 35px;
+
+        h1 {
+          font-size: 30px;
+          margin-bottom: 12px;
+        }
+
+        p {
+          font-size: 13px;
+          line-height: 22px;
+        }
+      }
+
+      .cardbox_holder {
+        height: auto;
+        flex-direction: column;
+        gap: 25px;
+
+        .cardbox_wrapper {
+          width: 100%;
+          height: auto;
+          min-height: 280px;
+          padding: 25px 15px;
+
+          h3 {
+            font-size: 22px;
+            margin-bottom: 15px;
+          }
+
+          p {
+            font-size: 13px;
+            line-height: 23px;
+
+            br {
+              display: none;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 375px) {
+  .cardholder {
+    .cardholder_wrapper {
+      .cardholder_text {
+        h1 {
+          font-size: 27px;
+        }
+
+        p {
+          font-size: 12px;
+        }
+      }
+
+      .cardbox_holder {
+        .cardbox_wrapper {
+          min-height: 260px;
+
+          h3 {
+            font-size: 20px;
+          }
+
+          p {
+            font-size: 12px;
+            line-height: 22px;
+          }
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 320px) {
+  .cardholder {
+    .cardholder_wrapper {
+      .cardholder_text {
+        h1 {
+          font-size: 24px;
+        }
+
+        p {
+          font-size: 11px;
+        }
+      }
+
+      .cardbox_holder {
+        .cardbox_wrapper {
+          min-height: 250px;
+          padding: 20px 12px;
+
+          h3 {
+            font-size: 18px;
+          }
+
+          p {
+            font-size: 11px;
+            line-height: 20px;
+          }
+        }
+      }
+    }
+  }
+}
